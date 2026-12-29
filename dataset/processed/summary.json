@@ -1,0 +1,52 @@
+[
+  {
+    "dataset": "BDD100K",
+    "split": "train",
+    "images": 4000,
+    "boxes": {
+      "car": 40720,
+      "bus": 667,
+      "truck": 1684,
+      "motor": 179,
+      "bike": 453
+    },
+    "invalid_boxes": 0
+  },
+  {
+    "dataset": "BDD100K",
+    "split": "val",
+    "images": 1000,
+    "boxes": {
+      "car": 10415,
+      "motor": 50,
+      "bus": 193,
+      "truck": 449,
+      "bike": 126
+    },
+    "invalid_boxes": 0
+  },
+  {
+    "dataset": "UA-DETRAC",
+    "split": "train",
+    "images": 4000,
+    "boxes": {
+      "car": 24196,
+      "van": 2679,
+      "bus": 1603,
+      "others": 185
+    },
+    "invalid_boxes": 0
+  },
+  {
+    "dataset": "UA-DETRAC",
+    "split": "val",
+    "images": 1000,
+    "boxes": {
+      "car": 9862,
+      "bus": 1303,
+      "van": 658,
+      "others": 271
+    },
+    "invalid_boxes": 0
+  }
+]
