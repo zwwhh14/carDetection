@@ -1,3 +1,5 @@
 dataset/raw/
 __pycache__/
 *.pyc
+scripts/
+data_processing_plan.md
