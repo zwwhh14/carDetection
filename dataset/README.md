@@ -12,9 +12,19 @@ dataset/
    └─ summary.json
 ```
 
-The current processed dataset contains 10,000 images, split evenly between the two datasets. Each dataset has 4,000 train images and 1,000 val images. Processed images are hard links to the corresponding raw images on this Windows volume. This keeps the expected train/val directory layout without storing a second physical copy. Do not edit or overwrite processed image paths because they refer to the raw file contents.
+The current processed dataset contains 10,000 images, split evenly between the two datasets. Each dataset has 4,000 train images, 500 val images, and 500 test images. Processed images are hard links to the corresponding raw images on this Windows volume. This keeps the expected train/val/test directory layout without storing a second physical copy. Do not edit or overwrite processed image paths because they refer to the raw file contents.
 
-BDD100K classes are `car`, `bus`, `truck`, `motor`, and `bike`. UA-DETRAC classes are `car`, `bus`, `van`, and `others`. Each dataset has its own class IDs.
+Both datasets now use the same seven-class ID table. BDD100K has labels 0-4, while UA-DETRAC uses labels 0, 1, 5, and 6.
+
+```text
+0 car
+1 bus
+2 truck
+3 motor
+4 bike
+5 van
+6 others
+```
 
 The processed UA-DETRAC split uses the official train XML sequences for `train` and official test XML sequences as `val`. Keep this distinction in reports because UA-DETRAC does not provide a separate validation set in these downloaded files.
 

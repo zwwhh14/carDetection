@@ -3,3 +3,5 @@ bus
 truck
 motor
 bike
+van
+others

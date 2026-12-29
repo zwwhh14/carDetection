@@ -130,3 +130,21 @@ dataset/
 | UA-DETRAC | val | 1,000 | 12,094 | car 9,862，bus 1,303，van 658，others 271 |
 
 精简版本总计 10,000 张图片和 95,693 个边界框，所有框均通过边界和归一化检查。生成脚本是 `scripts/create_reduced_dataset.py`。
+
+## 9. 统一类别 ID 和测试集
+
+后续训练统一使用 7 个类别 ID：
+
+```text
+0 car
+1 bus
+2 truck
+3 motor
+4 bike
+5 van
+6 others
+```
+
+BDD100K 使用其中的 0~4，UA-DETRAC 使用 `car=0`、`bus=1`、`van=5`、`others=6`。没有出现在某个数据集中的类别不会生成伪造框。
+
+原来的每个数据集 1,000 张 val 图片已固定随机拆分为 500 张 val 和 500 张 test。当前每个数据集的最终划分均为 4,000 train、500 val、500 test，总计 10,000 张。UA-DETRAC 的 train 仍来自训练 XML，val/test 均来自官方 test XML 序列。

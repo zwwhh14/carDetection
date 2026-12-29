@@ -1,4 +1,7 @@
 car
 bus
+truck
+motor
+bike
 van
 others
